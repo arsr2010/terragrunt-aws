@@ -1,0 +1,57 @@
+# Git ignore file for Terraform and Terragrunt
+
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terragrunt files
+.terragrunt-cache/
+.cache/
+generated/
+terragrunt_rendered.yaml
+.terragrunt-debug
+debug-logs/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+.env.local
+.envrc
+
+# Terraform Cloud
+terraform.tfstate
+terraform.tfstate.backup
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+*.exe
+
+# Logs
+*.log
+logs/
+
+# Local development
+local/
+tmp/
+*.json
+!*.json.example
